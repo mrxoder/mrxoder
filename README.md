@@ -7,7 +7,7 @@ I like building stuff, finding app vulnerabilities, and solving physics mysterie
 - **Facebook**: [Facebook](https://web.facebook.com/x0der666)
 - **Support** : [Support Xoder](https://mrxoder.github.io/support)
 
-*"The universe is full of beautiful mysteries, just waiting for you to solve them."*
+*"The universe is full of beautiful mysteries waiting to be solved."*
 
 ## 📌 Featured Projects
 ### 🗓️ [Bokk](https://bokk-bookingapp.vercel.app/)
