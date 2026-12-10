@@ -10,14 +10,6 @@ I like building stuff, finding app vulnerabilities, and solving physics mysterie
 *"The universe is full of beautiful mysteries waiting to be solved."*
 
 ## 📌 Featured Projects
-### 🗓️ [Bokk](https://bokk-bookingapp.vercel.app/)
-> A self-hosted booking app for appointments & rentals
-
-A lightweight, self-hostable booking platform designed for businesses that need full control over their scheduling. Built for appointments and rental management with a clean, user-friendly interface.
-- 🔧 **Type:** Web App
-- 🌐 **Live:** [bokk-bookingapp.vercel.app](https://bokk-bookingapp.vercel.app/)
----
-
 ### 🤖 [VelocityTrading](https://velocity.webforge.mg/)
 > An AI-powered decision engine for trading analysis
 Velocity lets traders bring their own AI API key (Anthropic, OpenAI, Gemini, Groq, or PuterJS) and write custom strategies to analyze real price data from Deriv. The engine processes the data through the user's chosen AI model and strategy logic to generate trading decisions — all buy/sell signals are simulation only, no real trades are executed.
