@@ -10,13 +10,16 @@ I like building stuff, finding app vulnerabilities, and solving physics mysterie
 *"The universe is full of beautiful mysteries waiting to be solved."*
 
 ## 📌 Featured Projects
-### 🤖 [VelocityTrading](https://velocity.webforge.mg/)
-> An AI-powered decision engine for trading analysis
-Velocity lets traders bring their own AI API key (Anthropic, OpenAI, Gemini, Groq, or PuterJS) and write custom strategies to analyze real price data from Deriv. The engine processes the data through the user's chosen AI model and strategy logic to generate trading decisions — all buy/sell signals are simulation only, no real trades are executed.
+### 🤖 [Velocity](https://github.com/mrxoder/Velocity-Desktop/releases/latest)
+> An AI-powered desktop app for trading analysis
+
+Velocity is a Linux desktop app that lets traders bring their own AI API key (Anthropic, OpenAI, DeepSeek) and write custom strategies to analyze real price data from Deriv. The app processes the data through your chosen AI model and strategy logic to generate trading decisions. All buy/sell signals are simulation only, and no real trades are executed.
+
 - 🔧 **Type:** AI Decision Engine / Trading Analyzer
-- 🤖 **AI Providers:** Anthropic · OpenAI · Gemini · Groq · PuterJS
-- 📊 **Data Source:** Deriv (live price data)
-- 🌐 **Live:** [velocity.webforge.mg](https://velocity.webforge.mg/)
+- 🖥️ **Platform:** Linux desktop
+- 🤖 **AI Providers:** Anthropic · OpenAI · DeepSeek
+- ⬇️ **Download:** [Latest release](https://github.com/mrxoder/Velocity-Desktop/releases/latest)
+
 ---
 
 ## 🚀 Let's Connect!  
