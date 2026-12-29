@@ -13,7 +13,7 @@ I like building stuff, finding app vulnerabilities, and solving physics mysterie
 <p align="left">
   <a href="https://github.com/mrxoder/Velocity-Desktop">
     <h2>
-    <img src="https://raw.githubusercontent.com/mrxoder/mrxoder/refs/heads/main/velocity.png" alt="Velocity logo" width="38"> Velocity </h2>
+    <img src="https://raw.githubusercontent.com/mrxoder/mrxoder/refs/heads/main/VelocityApp.png" alt="Velocity logo" width="38"> Velocity </h2>
   </a>
 </p>
 
