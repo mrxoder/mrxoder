@@ -10,15 +10,22 @@ I like building stuff, finding app vulnerabilities, and solving physics mysterie
 *"The universe is full of beautiful mysteries waiting to be solved."*
 
 ## 📌 Featured Projects
-### 🤖 [Velocity](https://github.com/mrxoder/Velocity-Desktop/releases/latest)
-> An AI-powered desktop app for trading analysis
+<p align="left">
+  <a href="https://github.com/mrxoder/Velocity-Desktop">
+    <h2>
+    <img src="https://raw.githubusercontent.com/mrxoder/mrxoder/refs/heads/main/velocity.png" alt="Velocity logo" width="38"> Velocity </h2>
+  </a>
+</p>
 
-Velocity is a Linux desktop app that lets traders bring their own AI API key (Anthropic, OpenAI, DeepSeek) and write custom strategies to analyze real price data from Deriv. The app processes the data through your chosen AI model and strategy logic to generate trading decisions. All buy/sell signals are simulation only, and no real trades are executed.
 
-- 🔧 **Type:** AI Decision Engine / Trading Analyzer
-- 🖥️ **Platform:** Linux desktop
-- 🤖 **AI Providers:** Anthropic · OpenAI · DeepSeek
-- ⬇️ **Download:** [Latest release](https://github.com/mrxoder/Velocity-Desktop/releases/latest)
+> An AI-powered trading analysis assistant.
+
+Velocity analyzes Deriv market data using your own strategies, draws on the chart alongside you, and proposes trade entries that you can accept on a demo account.
+
+- **Type:** Desktop app
+- **AI Providers:** HnuPhoton · Anthropic · OpenAI · DeepSeek
+- **Data Source:** Deriv
+- **Download:** [Latest release](https://github.com/mrxoder/Velocity-Desktop/releases/latest)
 
 ---
 
